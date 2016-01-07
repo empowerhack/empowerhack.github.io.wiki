@@ -2,4 +2,5 @@
 
 * Website
 * Slack
+* Video
 * etc
