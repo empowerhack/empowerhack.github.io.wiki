@@ -1,3 +1,6 @@
 Welcome to the empowerhack.github.io wiki!
 
-* Contributions
+* [Video Channels](Video-Channels)
+* How to Contribute
+   * Issues - ideas, bugs, comments, discussions etc
+   * Code/Content changes
