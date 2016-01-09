@@ -1,3 +1,5 @@
+Contributions can be from ideas, diagrams, blog posts to translation, designs, code etc. It all helps!
+
 * Tasks (Issues) should be small pieces of work with the benefits
    * Anyone with a spare few minutes can add value to the **EmpowerHack Family** of Projects
    * Even at slow times Progress might be small but still moving and keeping momentum 
