@@ -1,4 +1,4 @@
-**This is not finalised yet**
+**This has been DEPRECATED in favour of Slack & Google Hangouts Integration**
 
 ### Channels
 
